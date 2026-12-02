@@ -1,0 +1,14 @@
+{
+  "note": "Với 200 ảnh mô phỏng, lật ngang có thể tăng AP50 trên ảnh thật vì mô hình thấy xe và người ở nhiều vị trí trái, phải hơn.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
